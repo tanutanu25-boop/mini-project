@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feedback Form</title>
+  <link rel="stylesheet" href="feed.css">
+</head>
+<body>
+  <div class="form-container">
+    <h1>💬 Feedback Form</h1>
+    <form>
+      <!-- Name -->
+      <div class="form-group">
+        <label for="name">Name:</label>
+        <div class="input-wrapper">
+          <span class="icon">👤</span>
+          <input type="text" id="name" name="name" placeholder="Enter your name">
+        </div>
+      </div>
+
+      <!-- Email -->
+      <div class="form-group">
+        <label for="email">Email:</label>
+        <div class="input-wrapper">
+          <span class="icon">📧</span>
+          <input type="email" id="email" name="email" placeholder="Enter your email">
+        </div>
+      </div>
+
+      <!-- Rating -->
+      <div class="form-group">
+        <label for="rating">Rating:</label>
+        <select id="rating" name="rating">
+          <option value="">Select...</option>
+          <option value="5">🌟 Excellent</option>
+          <option value="4">👍 Good</option>
+          <option value="3">👌 Average</option>
+          <option value="2">😕 Poor</option>
+          <option value="1">👎 Very Poor</option>
+        </select>
+      </div>
+
+      <!-- Comments -->
+      <div class="form-group">
+        <label for="comments">Comments:</label>
+        <textarea id="comments" name="comments" rows="4" placeholder="Write your feedback..."></textarea>
+      </div>
+
+      <!-- Submit -->
+      <button type="submit" class="btn">🚀 Submit Feedback</button>
+    </form>
+  </div>
+</body>
+</html>

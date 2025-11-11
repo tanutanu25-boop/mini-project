@@ -1,0 +1,99 @@
+/* Global Typography */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f6f9;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+/* Product Card (Box Model + Background + Border) */
+.card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  overflow: hidden;
+  max-width: 320px;
+  transition: transform 0.3s ease;
+}
+
+/* Pseudo-class hover effect */
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* Product Image */
+.card-img {
+  width: 100%;
+  display: block;
+}
+
+/* Card Content */
+.card-content {
+  padding: 16px;
+}
+
+/* Typography */
+.card-title {
+  font-size: 1.4em;
+  margin: 0 0 8px;
+  color: #2c3e50;
+}
+
+.card-description {
+  font-size: 0.95em;
+  color: #555;
+  margin-bottom: 16px;
+}
+
+/* Flexbox for footer alignment */
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Price styling */
+.price {
+  font-size: 1.2em;
+  font-weight: bold;
+  color: #27ae60;
+}
+
+/* Button styling */
+.btn {
+  background: #3498db;
+  color: #fff;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+/* Button hover pseudo-class */
+.btn:hover {
+  background: #2980b9;
+}
+
+/* Responsive Design with Media Queries */
+@media (max-width: 500px) {
+  .card {
+    max-width: 90%;
+  }
+
+  .card-title {
+    font-size: 1.2em;
+  }
+
+  .price {
+    font-size: 1em;
+  }
+
+  .btn {
+    padding: 8px 12px;
+    font-size: 0.9em;
+  }
+}
